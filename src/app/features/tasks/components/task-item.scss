@@ -1,0 +1,46 @@
+.task-item-card {
+  padding: 16px 20px;
+  border-radius: 14px;
+  transition: box-shadow 0.2s ease, transform 0.1s ease;
+  background: #fff;
+  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.06);
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  }
+
+  &.completed {
+    opacity: 0.75;
+
+    mat-checkbox .mdc-checkbox__background,
+    mat-checkbox .mdc-checkbox__checkmark-path {
+      color: #3A35C0 !important;
+    }
+
+    .task-header {
+      text-decoration: line-through;
+      color: #454296;
+    }
+  }
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+/* Ajustes de botones */
+button[mat-icon-button] {
+  border-radius: 8px !important;
+
+  mat-icon {
+    font-size: 22px;
+  }
+}

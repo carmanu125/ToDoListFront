@@ -1,0 +1,39 @@
+<div class="page-container">
+
+  <div class="header mat-elevation-z2">
+    <h1>Tareas</h1>
+    <button mat-raised-button color="primary" (click)="newTask()">Nueva Tarea</button>
+  </div>
+
+  <div class="metrics-grid">
+    <mat-card class="metric-card">
+      <mat-card-title>Total</mat-card-title>
+      <mat-card-content>{{ total() }}</mat-card-content>
+    </mat-card>
+
+    <mat-card class="metric-card">
+      <mat-card-title>Completadas</mat-card-title>
+      <mat-card-content>{{ completed() }}</mat-card-content>
+    </mat-card>
+
+    <mat-card class="metric-card">
+      <mat-card-title>Pendientes</mat-card-title>
+      <mat-card-content>{{ pending() }}</mat-card-content>
+    </mat-card>
+  </div>
+
+  <div class="filters">
+    <button mat-stroked-button (click)="setFilter('all')">Todas</button>
+    <button mat-stroked-button color="primary" (click)="setFilter('completed')">Completadas</button>
+    <button mat-stroked-button color="accent" (click)="setFilter('pending')">Pendientes</button>
+  </div>
+
+  <div class="task-grid">
+    <app-task-item
+      *ngFor="let task of tasksFiltered(); trackBy: trackById"
+      [task]="task"
+      class="task-card">
+    </app-task-item>
+  </div>
+
+</div>

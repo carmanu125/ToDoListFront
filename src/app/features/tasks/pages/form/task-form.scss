@@ -1,0 +1,40 @@
+.form-container {
+  display: flex;
+  justify-content: center;
+  padding: 32px;
+}
+
+.task-form-card {
+  width: 100%;
+  max-width: 620px;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+
+  mat-card-title {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+}
+
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+/* Botón */
+button[mat-flat-button] {
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 10px;
+
+  &:hover {
+    background-color: #454296 !important;
+  }
+}

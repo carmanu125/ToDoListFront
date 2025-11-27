@@ -1,0 +1,19 @@
+<mat-card class="task-item-card" [class.completed]="task.isCompleted">
+
+  <div class="task-header">
+    <mat-checkbox [checked]="task.isCompleted" (change)="toggle()">
+      {{ task.title }}
+    </mat-checkbox>
+
+    <div class="actions">
+      <button mat-icon-button color="primary" (click)="edit()">
+        <mat-icon>edit</mat-icon>
+      </button>
+
+      <button mat-icon-button color="warn" (click)="delete()">
+        <mat-icon>delete</mat-icon>
+      </button>
+    </div>
+  </div>
+
+</mat-card>
